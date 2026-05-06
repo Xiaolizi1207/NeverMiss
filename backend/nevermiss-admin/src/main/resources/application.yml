@@ -1,0 +1,50 @@
+spring:
+  application:
+    name: nevermiss-admin
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/never-miss
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+  sql:
+    init:
+#      schema-locations: classpath:db/schema-mysql.sql
+#      data-locations: classpath:db/data-mysql.sql
+  # Redis 配置 docker run --name my-redis -p 6379:6379 -d redis
+  data:
+    redis:
+      host: 127.0.0.1
+      database: 0
+      port: 6379
+# mybatis ?????
+#mybatis:
+#??????
+file:
+  upload:
+    path: D:/upload/
+server:
+  port: 8080
+# JWT 配置
+jwt:
+  secret: pY9r3hfjKx1zXq2nVJ7+Pdw4f8T2e1s0==
+  expiration: 86400
+# 飞书 配置
+feishu:
+  app-id: cli_a9a3c2318439dbd6
+  app-secret: 6KMK4UqaFDkdD0AupLqk9fIHTDjP6Xu5
+# Mybaits-Plus配置
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# minio 配置
+minio:
+  access-key: admin
+  secret-key: admin536786
+  endpoint: http://localhost:9000
+  bucket: nevermiss-bucket
+knife4j:
+  setting:
+    language: zh_cn
+  enable: true

@@ -1,0 +1,25 @@
+{
+  "hash": "34d834a6",
+  "configHash": "a42c5475",
+  "lockfileHash": "0ab6bd02",
+  "browserHash": "b7be11fc",
+  "optimized": {
+    "@/node_modules/uview-plus": {
+      "src": "../../../../../node_modules/uview-plus/index.js",
+      "file": "@_node_modules_uview-plus.js",
+      "fileHash": "87f80bd4",
+      "needsInterop": false
+    },
+    "lucide-vue-next": {
+      "src": "../../../../../node_modules/lucide-vue-next/dist/esm/lucide-vue-next.js",
+      "file": "lucide-vue-next.js",
+      "fileHash": "2ef1d7cc",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-CSAU5B4Q": {
+      "file": "chunk-CSAU5B4Q.js"
+    }
+  }
+}
